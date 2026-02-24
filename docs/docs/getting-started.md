@@ -2,14 +2,14 @@
 sidebar_position: 2
 id: getting-started
 title: Getting Started
-description: Getting Started with Dominate A.I.
+description: Getting Started with DealCrest
 slug: /getting-started
 sidebar_label: 'Getting Started'
 ---
 
 ## Installation
 
-Dominate has Frontend and Backend Services.
+DealCrest has Frontend and Backend Services.
 
 ## Node Version
 
@@ -19,7 +19,7 @@ Dominate has Frontend and Backend Services.
 ## Clone the Repository
 
 ```
-git clone https://gitlab.com/dominate-ai/dominate.git
+git clone <repository-url>
 ```
 
 ## To Run Backend
@@ -35,7 +35,7 @@ Start mongodb on port 27017, redis on port 6379 and minio on ports 9000 and 9001
 ```
 docker compose -f docker-compose-dev.yml up -d
 ```
-To run the dominate backend
+To run the DealCrest backend
 
 ```
 npm run local

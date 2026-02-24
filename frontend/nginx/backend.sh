@@ -33,7 +33,7 @@ docker image prune -a -f
 
 # for backend
 # pull the code....
-git clone git@gitlab.com:dominate-ang/dominate-backend.git
+git clone <repository-url>
 
 if [ $? -eq 0 ]
 then

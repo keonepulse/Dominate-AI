@@ -1,4 +1,4 @@
-# Dominate AI — Master Task List
+# DealCrest — Master Task List
 
 > Track all engineering, OSS, and product tasks across sessions.
 > Format: `- [ ]` = pending · `- [x]` = done · add `[session N]` tag when completed.
@@ -127,7 +127,7 @@
 - [ ] 🔴 Fix root `docker-compose.yaml` — add backend, MongoDB, Redis, MinIO services; fix `fronend` typo
 - [ ] 🟠 Create `docker-compose.dev.yml` — hot-reload for both frontend and backend with volume mounts
 - [ ] 🟠 Create `docker-compose.prod.yml` — resource limits, restart policies, no source volume mounts
-- [ ] 🟠 Publish Docker images to GitHub Container Registry (`ghcr.io/dominateai/dominate-ai`)
+- [ ] 🟠 Publish Docker images to GitHub Container Registry (`ghcr.io/<your-org>/dealcrest`)
 - [ ] 🟠 Write GitHub Actions CI pipeline:
   - [ ] Lint + type-check on every PR
   - [ ] Frontend tests on every PR
@@ -218,7 +218,7 @@
 - [ ] 🟡 Plan Hacker News "Show HN" post (same timing as Product Hunt)
 - [ ] 🟡 Apply for OpenSSF Best Practices badge
 - [ ] 🟡 Tag relevant issues with `hacktoberfest` label each October
-- [ ] 🟡 Add `USERS.md` — community-maintained list of companies/projects using Dominate AI
+- [ ] 🟡 Add `USERS.md` — community-maintained list of companies/projects using DealCrest
 
 ---
 

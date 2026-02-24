@@ -10,20 +10,20 @@ import {themes as prismThemes} from 'prism-react-renderer';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'Dominate AI Docs',
-  tagline: 'Developer Documentation for Dominate Frontend and Backend',
+  title: 'DealCrest Docs',
+  tagline: 'Developer Documentation for DealCrest Frontend and Backend',
   favicon: 'img/favicon.ico',
 
   // Set the production url of your site here
-  url: 'https://dominateai.github.io',
+  url: 'https://example.com',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: '/Dominate-AI/',
+  baseUrl: '/DealCrest/',
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
-  organizationName: 'DominateAi', // Usually your GitHub org/user name.
-  projectName: 'Dominate-AI', // Usually your repo name.
+  organizationName: 'your-org', // Usually your GitHub org/user name.
+  projectName: 'DealCrest', // Usually your repo name.
 
   onBrokenLinks: 'throw',
   onBrokenMarkdownLinks: 'warn',
@@ -45,8 +45,7 @@ const config = {
           sidebarPath: './sidebars.js',
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
-          editUrl:
-            'https://github.com/DominateAi/Dominate-AI/tree/main/docs',
+          editUrl: undefined,
         },
         blog: {
           showReadingTime: true,
@@ -56,8 +55,7 @@ const config = {
           },
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
-          editUrl:
-            'https://github.com/DominateAi/Dominate-AI/tree/main/docs',
+          editUrl: undefined,
           // Useful options to enforce blogging best practices
           onInlineTags: 'warn',
           onInlineAuthors: 'warn',
@@ -78,7 +76,7 @@ const config = {
       navbar: {
         title: '',
         logo: {
-          alt: 'Dominate Logo',
+          alt: 'DealCrest Logo',
           src: 'img/logo-color-white.svg',
         },
         items: [
@@ -89,11 +87,6 @@ const config = {
           //   label: 'Getting Started',
           // },
           // {to: '/blog', label: 'Blog', position: 'left'},
-          // {
-          //   href: 'https://github.com/DominateAi/Dominate-AI',
-          //   label: 'GitHub',
-          //   position: 'right',
-          // },
         ],
       },
       footer: {
@@ -112,38 +105,8 @@ const config = {
               },
             ],
           },
-          {
-            title: 'Community',
-            items: [
-              {
-                label: 'Stack Overflow',
-                href: 'https://stackoverflow.com/questions/tagged/docusaurus',
-              },
-              {
-                label: 'Discord',
-                href: 'https://discordapp.com/invite/docusaurus',
-              },
-              {
-                label: 'X',
-                href: 'https://x.com/docusaurus',
-              },
-            ],
-          },
-          {
-            title: 'More',
-            items: [
-              // {
-              //   label: 'Blog',
-              //   to: '/blog',
-              // },
-              {
-                label: 'GitHub',
-                href: 'https://github.com/DominateAi/Dominate-AI',
-              },
-            ],
-          },
         ],
-        copyright: `Copyright © ${new Date().getFullYear()} Dominate AI`,
+        copyright: `Copyright © ${new Date().getFullYear()} DealCrest`,
       },
       prism: {
         theme: prismThemes.github,

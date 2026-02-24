@@ -146,7 +146,7 @@ class InvoiceTemplate1 extends Component {
                             }}
                           >
                             <td style={{ padding: "20px" }}>
-                              Dominate Monthly Subscription
+                              DealCrest Monthly Subscription
                             </td>
                             <td style={{ padding: "20px" }}>Astronaut</td>
                             <td
@@ -227,7 +227,7 @@ class InvoiceTemplate1 extends Component {
                 paddingBottom: "22px",
               }}
             >
-              Copyright &copy; 2020. Dominate. All Rights Reserved
+              Copyright &copy; 2020. DealCrest. All Rights Reserved
             </td>
           </tr>
         </tfoot>

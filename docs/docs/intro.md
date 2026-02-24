@@ -2,21 +2,16 @@
 sidebar_position: 1
 id: intro
 title: Introduction
-description: Introduction to Dominate
+description: Introduction to DealCrest
 slug: /intro
 sidebar_label: 'Introduction'
 ---
 
 # Introduction
 
-### Dominate A.I - The world's best Open Source CRM for High Ticket B2B Sales
+### DealCrest - An Open Source CRM for High Ticket B2B Sales
 
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/dominate-ai/?viewAsMember=true)
-![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/dominate.ai/?hl=en)
-![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=for-the-badge&logo=Twitter&logoColor=white)
-
-Dominate A.I. is designed for businesses where every deal counts—perfect for high-ticket sales with long sales cycles and account-based selling strategies. Whether you’re a tech company managing SaaS clients or a consultancy nurturing high-value partnerships, Dominate A.I. empowers your team to stay organized and close deals faster.  
+DealCrest is designed for businesses where every deal counts—perfect for high-ticket sales with long sales cycles and account-based selling strategies. Whether you’re a tech company managing SaaS clients or a consultancy nurturing high-value partnerships, DealCrest empowers your team to stay organized and close deals faster.  
 
 ## Technologies Used
 
@@ -38,12 +33,8 @@ Dominate A.I. is designed for businesses where every deal counts—perfect for h
 - **Task Management:** Stay on top of your to-dos with an intuitive task manager built for sales workflows.  
 - **Customizable CRM:** Fully open source, giving you the flexibility to tailor features to your unique business needs.  
 
-Start dominating your sales process with **Dominate A.I.** today!
-
-![](../static/img/website_screenshot.png)
-
-![](../static/img/Dashboard.png)
+Take command of your sales process with **DealCrest** today!
 
 ## CLI Tools
 
-Dominate A.I. provides command-line interface (CLI) tools for different operating systems to help you manage your development environment easily. These tools are available in the `cli-binaries` directory.
+DealCrest provides command-line interface (CLI) tools for different operating systems to help you manage your development environment easily. These tools are available in the `cli-binaries` directory.

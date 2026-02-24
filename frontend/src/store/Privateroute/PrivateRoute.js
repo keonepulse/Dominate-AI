@@ -33,7 +33,7 @@ const PrivateRoute = ({ component: Component, auth, ...rest }) => {
         open={true}
         description={
           !isEmpty(auth.user.role) && auth.user.role.name == "Administrator"
-            ? "Your free trial has expired. Please pay now to continue using Dominate."
+            ? "Your free trial has expired. Please pay now to continue using DealCrest."
             : "Sorry, your free trial ended. Please Contact Your Administrator"
         }
       />

@@ -52,7 +52,7 @@ program
         console.log("dominate-ai directory already exists. Skipping installation.");
         return;
       }
-      await git().clone("https://github.com/DominateAi/Dominate-AI.git", "dominate-ai", {
+      await git().clone(process.env.DEALCREST_REPO_URL || "<repository-url>", "dominate-ai", {
         "--depth": 1,
         "--single-branch": true,
       });
